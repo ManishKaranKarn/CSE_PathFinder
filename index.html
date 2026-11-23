@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSE PathFinder — Prototype v0.2 (Functional)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col font-sans antialiased">
+
+  <div class="bg-indigo-950/80 border-b border-indigo-800/60 text-indigo-200 text-xs py-2 px-4 text-center">
+    CSE PathFinder — Prototype v0.2 (Functional Build) | Branch: <span class="font-mono">prototype-2-functional</span> | LocalStorage Enabled
+  </div>
+
+  <header class="bg-slate-900/90 backdrop-blur border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <button onclick="navigate('home')" class="flex items-center gap-2.5 text-left">
+        <span class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-sm shadow">
+          CP
+        </span>
+        <div>
+          <span class="font-bold text-base tracking-tight block leading-none text-white">CSE PathFinder</span>
+          <span class="text-[11px] text-slate-400">Find your direction. Plan your journey.</span>
+        </div>
+      </button>
+
+      <nav class="flex items-center gap-1 sm:gap-2 overflow-x-auto">
+        <button onclick="navigate('home')" id="nav-home" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800">
+          Home
+        </button>
+        <button onclick="navigate('discover')" id="nav-discover" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800">
+          Discover
+        </button>
+        <button onclick="navigate('fields')" id="nav-fields" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800">
+          Fields
+        </button>
+        <button onclick="navigate('roadmap')" id="nav-roadmap" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800">
+          8-Sem Roadmap
+        </button>
+        <button onclick="navigate('dashboard')" id="nav-dashboard" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800">
+          Progress
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-root" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8"></main>
+
+  <footer class="border-t border-slate-800 bg-slate-900/60 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
+      <div>
+        <p class="font-semibold text-slate-200">CSE PathFinder — Prototype v0.2 (Functional)</p>
+        <p class="mt-0.5">Interest &amp; readiness self-assessment for B.Tech CSE exploration. Not a psychometric or aptitude test.</p>
+      </div>
+      <div>
+        Next in v1.0: Try-Before-You-Choose scenarios, market/salary context, complementary pairs &amp; exit paths.
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

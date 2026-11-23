@@ -1,0 +1,10 @@
+.nav-active {
+  background-color: rgb(79, 70, 229);
+  color: #ffffff !important;
+}
+
+.glass-card {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(51, 65, 85, 0.8);
+  border-radius: 0.85rem;
+}
