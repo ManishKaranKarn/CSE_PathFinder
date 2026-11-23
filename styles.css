@@ -1,0 +1,44 @@
+/* Wireframe aesthetic styles for Prototype v0.1 */
+body {
+  background-image: radial-gradient(#d4d4d4 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.wire-card {
+  background: #ffffff;
+  border: 2px solid #171717;
+  box-shadow: 4px 4px 0px #171717;
+}
+
+.wire-box-dashed {
+  background: #fafafa;
+  border: 2px dashed #737373;
+}
+
+.wire-btn-primary {
+  background: #171717;
+  color: #ffffff;
+  border: 2px solid #171717;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.wire-btn-primary:hover {
+  background: #404040;
+}
+
+.wire-btn-secondary {
+  background: #ffffff;
+  color: #171717;
+  border: 2px solid #171717;
+  transition: background 0.1s ease;
+}
+
+.wire-btn-secondary:hover {
+  background: #e5e5e5;
+}
+
+.nav-active {
+  background: #171717;
+  color: #ffffff;
+  border-color: #171717 !important;
+}
